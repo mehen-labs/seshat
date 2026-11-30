@@ -1,19 +1,19 @@
 {
-  "version": 12,
-  "sha256": "34fe875e141391cd5121b0ae255150191e4007b8b605c9614f71fb3065a1bf7a",
-  "bytes": 1109510,
+  "version": 13,
+  "sha256": "c33ca52a4d630e99b6fb500987d9e6e02b97578081ad02f34213a8e678e18d85",
+  "bytes": 1421265,
   "ubo": {
-    "etiqueta": "1.77.0",
-    "commit": "07960e23ab0a994b4ffb88be35d625cd8aa6ad7b",
+    "etiqueta": "1.77.4",
+    "commit": "107ff911f2c091fb38ef9b3d3c7e84e2d0eb18fa",
     "licencia": "GPL-3.0",
-    "codigo": "https://github.com/gorhill/uBlock/tree/07960e23ab0a994b4ffb88be35d625cd8aa6ad7b"
+    "codigo": "https://github.com/gorhill/uBlock/tree/107ff911f2c091fb38ef9b3d3c7e84e2d0eb18fa"
   },
   "brave": {
-    "commit": "39f45b829ba20310699fa3cb96ebbdbb7e341eed",
-    "sha256": "ce5ffa64e3f915268462dcba4b3b0da9290d3bc4d3faaaa8115ae68cccb900d1",
+    "commit": "502dd908896e93a9c02f56354bdb983f80efca94",
+    "sha256": "70d4ff758fd17e31e23b84f8869c5eb6f4db2775cfe429cc671f81a8b37767b9",
     "licencia": "MPL-2.0",
-    "codigo": "https://github.com/brave/adblock-resources/tree/39f45b829ba20310699fa3cb96ebbdbb7e341eed"
+    "codigo": "https://github.com/brave/adblock-resources/tree/502dd908896e93a9c02f56354bdb983f80efca94"
   },
   "receta": "c9708d7abea9c45ded546e3da0c9322e01358ede3a8118d5419579fb456aadb5",
-  "fecha": "2026-11-25T19:59:31Z"
+  "fecha": "2026-11-30T23:28:57Z"
 }
